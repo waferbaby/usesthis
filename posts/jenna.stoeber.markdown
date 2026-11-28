@@ -37,6 +37,7 @@ I wish I had a room that was exclusively dedicated to video work! A beautiful, s
 
 [after-effects]: https://www.adobe.com/products/aftereffects.html "Motion graphics and video editing software."
 [audacity]: https://sourceforge.net/projects/audacity/ "An open-source, cross-platform audio editor."
+[blackwidow]: https://www.razer.com/gaming-keyboards/razer-blackwidow-v3 "A mechnical keyboard."
 [cam-link-4k]: https://www.elgato.com/us/en/p/cam-link-4k "A dongle for using a digital camera as a web cam."
 [canva]: https://www.canva.com/ "Web-based design software."
 [cloudlifter-cl-1]: https://www.amazon.com/Cloud-Microphones-CL-1-Cloudlifter/dp/B004MQSV04 "A microphone booster."
